@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Test data and outputs
+*.fa
+*.bam
+*.bam.bai
+*.paf
